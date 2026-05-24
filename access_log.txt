@@ -1,0 +1,19 @@
+2026-05-24 11:50:54,259 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-24 11:50:54,259 - [33mPress CTRL+C to quit[0m
+2026-05-24 11:50:54,268 -  * Restarting with stat
+2026-05-24 11:50:54,574 -  * Debugger is active!
+2026-05-24 11:50:54,578 -  * Debugger PIN: 138-542-802
+2026-05-24 11:51:12,338 - 127.0.0.1 - - [24/May/2026 11:51:12] "GET / HTTP/1.1" 200 -
+2026-05-24 11:51:19,386 - SUCCESS_DUMP | IP=127.0.0.1 | UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0 | Referer=http://127.0.0.1:5000/ | Time=2026-05-24 11:51:19
+2026-05-24 11:51:19,415 - 127.0.0.1 - - [24/May/2026 11:51:19] "GET /download HTTP/1.1" 200 -
+2026-05-24 12:09:54,346 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-24 12:09:54,350 - [33mPress CTRL+C to quit[0m
+2026-05-24 12:09:54,359 -  * Restarting with stat
+2026-05-24 12:09:54,666 -  * Debugger is active!
+2026-05-24 12:09:54,671 -  * Debugger PIN: 138-542-802
+2026-05-24 12:10:10,081 - 127.0.0.1 - - [24/May/2026 12:10:10] "GET / HTTP/1.1" 200 -
+2026-05-24 12:10:11,460 - 127.0.0.1 - - [24/May/2026 12:10:11] "GET / HTTP/1.1" 200 -
+2026-05-24 12:10:13,388 - SUCCESS_DUMP | IP=127.0.0.1 | UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0 | Referer=http://127.0.0.1:5000/ | Time=2026-05-24 12:10:13
+2026-05-24 12:10:13,418 - 127.0.0.1 - - [24/May/2026 12:10:13] "GET /download HTTP/1.1" 200 -
